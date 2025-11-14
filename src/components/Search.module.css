@@ -1,0 +1,59 @@
+.buttons {
+  margin-top: 20px;
+}
+
+.trailerBtn {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: background 0.3s ease;
+}
+
+.trailerBtn:hover {
+  background-color: #f40612;
+}
+
+/* Trailer Modal */
+.trailerModal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trailerContent {
+  position: relative;
+  width: 80%;
+  max-width: 900px;
+  background: black;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.trailerOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.trailerCloseBtn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: crimson;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  z-index: 10;
+}

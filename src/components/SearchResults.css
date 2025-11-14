@@ -1,0 +1,53 @@
+.search-results-container{
+    padding: 0rem;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  background:rgb(182, 182, 182);
+  color: rgb(0, 0, 0);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+
+
+.search-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heart-icon {
+  color: #ff3b3b;
+  font-size: 1.4rem;
+  /* transition: transform 0.2s ease; */
+}
+
+.heart-icon:hover {
+  transform: scale(1.2);
+}
+
+.rating {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffcc00;
+}
